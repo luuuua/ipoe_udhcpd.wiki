@@ -23,5 +23,4 @@
 ## 三、白名单功能
 开启后，ipoe服务只处理白名单里的mac发来的discovery/request。
 在linux服务器上执行`touch /tmp/udhcpd_need_whitelist`即可开启
-## 四、注意事项
-> 如果discovery里不携带option60的话，ipoe服务会向其提供dhcp服务
+
