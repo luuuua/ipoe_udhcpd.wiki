@@ -13,8 +13,8 @@
     3. Lease
     4. Route（i.e. 192.168.10.1）
     5. Netmask
-6. 给eth1设置一个IP。Ifconfig eth0 192.168.10.1 (必须跟conf里的route设成同一个IP)
-7. 执行./udpcpd -f sample/udhcpd.conf -p 4567 -u 1234 (1234是ipoe拨号用户名，4567是密码)
+6. 给eth1设置一个IP。`ifconfig eth0 192.168.10.1` (必须跟conf里的route设成同一个IP)
+7. 执行`./udpcpd -f sample/udhcpd.conf -p 4567 -u 1234` (1234是ipoe拨号用户名，4567是密码)
 ## 二、转发eth1的流量给eth0
 > 使eth1下连接的设备能共享eth0的网络。
 
