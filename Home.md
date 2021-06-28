@@ -2,7 +2,8 @@
 ## 一、部署ipoe服务
 > 首先你的服务器得有两个网卡，如果只有一张网卡，那这个ipoe服务器只能用作拨号，否则客户端即使拨上号了，也没法通过另外一张（假设能上网的）网卡连接到internet
 
-> 假设服务器有两张网卡，分别是eth0，eth1. eth0上网，eth1用于提供ipoe服务。
+> 假设服务器有两张网卡，分别是eth0、eth1。 eth0上网，eth1用于提供ipoe服务。
+
 1. 从github下载[源码](https://github.com/luuuua/ipoe_udhcpd)
 2. 解压
 3. cd udhcpd
